@@ -101,3 +101,17 @@ h3{font-size:20px}.example{padding-inline-start:15px}.row{font-size:14px}
 .sample{grid-template-columns:21% 1fr}.sample img{width:100%}
 #fort .wide{margin-bottom:14px}
 @media(max-width:610px){.split,#nsq .split{display:flex;flex-direction:column;gap:23px}.split figure{width:55%}.sample{grid-template-columns:1fr}.sample img{display:none}.duo{gap:10px}.roles{max-width:100%}}
+.identity{display:flex;align-items:center;gap:7%;margin-bottom:21px}
+.identity .sign{margin:0;font-size:clamp(29px,2.7vw,37px);white-space:nowrap}
+.portrait{width:min(40%,116px);height:auto;aspect-ratio:1;display:block;border-radius:12%}
+@media(min-width:841px) and (max-height:830px){.portrait{width:88px}.identity{margin-bottom:15px}nav a{padding:3px 0}}
+@media(max-width:840px){
+.bio{position:relative}
+.identity{display:block;margin-bottom:24px}
+.identity .sign{font-size:clamp(23px,6vw,29px)}
+.portrait{width:clamp(78px,24vw,119px);position:absolute;inset-inline-end:0;top:65px}
+h1,.roles,.city{max-width:calc(100% - clamp(78px,24vw,119px) - 11px)}
+h1{font-size:clamp(24px,6.9vw,35px)}
+}
+@media(max-width:410px){.roles,html[dir=rtl] .roles{font-size:14px}.city{font-size:13px}.portrait{top:60px}}
+@media(max-width:365px){header{font-size:12px;gap:9px}.identity .sign{font-size:21px}}
