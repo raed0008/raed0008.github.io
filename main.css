@@ -89,3 +89,15 @@ h3{font-size:20px}.example{padding-inline-start:15px}.row{font-size:14px}
 }
 @media(max-width:410px){header .long{display:none}.sign{font-size:24px}header{top:28px;gap:11px}.roles{font-size:16px}nav a{gap:7px;font-size:13px}nav a img{width:22px;height:22px}html[dir=rtl] nav a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.zoom{transition:none}}
+.split,.duo,.sample{display:grid;gap:5%;align-items:center;grid-template-columns:31% 1fr;margin-block:29px}
+.split figure,.split h3:first-child,.split .lede,.sample .example{margin:0}
+.split img,.wide img,.duo img,.split button,.wide button,.duo button{display:block;width:100%}
+.split img{border-radius:10% / 5%}
+#nsq .split{grid-template-columns:35% 1fr}
+#nsq img{border-radius:0}
+#nsq .lede{font-size:20px}
+.wide img{border:1px solid #e9e8e5}
+.duo{grid-template-columns:1fr 1fr;gap:2.5%;margin:0}
+.sample{grid-template-columns:21% 1fr}.sample img{width:100%}
+#fort .wide{margin-bottom:14px}
+@media(max-width:610px){.split,#nsq .split{display:flex;flex-direction:column;gap:23px}.split figure{width:55%}.sample{grid-template-columns:1fr}.sample img{display:none}.duo{gap:10px}.roles{max-width:100%}}
